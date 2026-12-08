@@ -1,0 +1,8 @@
+.DS_Store
+*.app/
+.build/
+.swiftpm/
+ModuleCache/
+*.xcuserstate
+xcuserdata/
+tasks.json

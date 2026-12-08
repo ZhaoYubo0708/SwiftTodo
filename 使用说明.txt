@@ -1,0 +1,12 @@
+小小待办 — Swift / SwiftUI 原生 macOS 程序
+
+双击“小小待办.app”运行。
+输入任务，按回车或点击“添加”。
+点击任务左边的圆圈切换完成状态；点击垃圾桶删除。
+打开“只看未完成”可筛选任务。
+任务自动保存，退出后再次打开仍然保留。
+
+数据文件：~/Library/Application Support/SwiftTodo/tasks.json
+源代码：main.swift
+修改源码后，双击 build.command 重新编译并启动（需要本机 Swift 工具链）。
+无需安装第三方依赖，无需联网。
